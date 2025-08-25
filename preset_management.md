@@ -2,7 +2,7 @@
 # Preset Management
 This page provides information about managing presets in the SimsSwitcher application.
 ## Overview
-The Preset Management features allow users to export and import presets for mods, MCCC, and packs. This enables you to easily share your configurations with others or transfer them between different installations of SimsSwitcher. Presets can be exported to a json file, along with an optional zip file containing the necessary mods, and imported back into the application when needed. This is done on the [Settings page](settings.md).
+The Preset Management features allow users to export and import presets for mods, MCCC, and packs. This enables you to easily share your configurations with others or transfer them between different installations of SimsSwitcher. Presets can be exported to a json file, along with an optional zip file containing the necessary mods, and imported back into the application when needed. This is done on the [Settings page](settings).
 ## Features
 - **Export Presets**: Export any number of your saved presets for mods, MCCC, or packs to a specified location. This creates json files containing the selected presets and optionally a zip file containing the mods needed for your presets that can be imported later or shared with others. Click the "Export Presets..." button on the Settings page to choose which presets to export and where to save the files.
 - **Import Presets**: Import presets from a previously exported json file. This allows you to quickly add multiple presets to your SimsSwitcher application. Click the "Import Presets..." button on the Settings page to select the json file containing the presets you want to import and/or a zip file containing mods.
