@@ -10,7 +10,7 @@ The Packs page allows users to view and manage the game packs they load when lau
 - **Delete Pack Presets**: Users can select a preset from the list and click "Delete" to remove it from the list. This helps manage and organize presets.
 - **Launch Sims 4 with Selected Packs**: After selecting packs, users can start the game with the chosen pack configuration.
 ## Usage
-1. Ensure that the Sims 4 installation directory is set correctly in the Settings page of the SimsSwitcher application.
+1. Ensure that the Sims 4 installation directory is set correctly in the [Settings page](settings) of the SimsSwitcher application.
 2. Navigate to the Packs page in the SimsSwitcher application.
 3. View the list of installed packs detected by the application.
 4. To create a new pack preset, select the desired packs from the list and enter a name in the text box, then click "Save".
@@ -23,7 +23,7 @@ The Packs page allows users to view and manage the game packs they load when lau
 - Pack presets are stored via QSettings in the application configuration file.
 ## Troubleshooting
 ### No Packs Detected
-- Ensure that the Sims 4 installation directory is set correctly in the Settings page of the SimsSwitcher application.
+- Ensure that the Sims 4 installation directory is set correctly in the [Settings page](settings) of the SimsSwitcher application.
 - Verify that the Sims 4 game is installed and that you have packs installed.
 - Ensure that the application has permission to read the Sims 4 installation directory.
 - If you have received a network error when starting the application, the pack mapping file may not have been downloaded. Please check your internet connection and restart the application to attempt to download the file again. Also check the inc folder in the application directory to see if the packsDil.csv file exists.

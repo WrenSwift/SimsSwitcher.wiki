@@ -1,11 +1,11 @@
 Welcome to the SimsSwitcher wiki!
 
 For detailed information on how to use the application, please refer to the following pages:
-- [Settings](settings.md)
-- [Mods](mods.md)
-- [Packs](Packs.md)
-- [Preset Management](preset_management.md)
-- [MCCC](mccc.md)
+- [Settings](settings)
+- [Mods](mods)
+- [Packs](Packs)
+- [Preset Management](preset_management)
+- [MCCC](mccc)
 
 If you encounter any issues or have questions, please visit the [GitHub Issues page](https://github.com/WrenSwift/SimsSwitcher/issues).
 
